@@ -1,1 +1,1 @@
-2019 All right reserved. Kenson G.
+Will be updated periodically. Manage by Kenson G.
